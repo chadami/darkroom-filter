@@ -1,0 +1,5 @@
+{
+  "name": "RA-4 Digital Ringaround",
+  "description": "A darkroom assistant for analog color printing. Visualize color corrections using a digital 3x3 ringaround grid to calculate precise enlarger filter settings.",
+  "requestFramePermissions": []
+}
